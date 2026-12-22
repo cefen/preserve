@@ -70,5 +70,15 @@ namespace Charge.UI
         {
             _tooltipContent = newContent;
         }
+
+        // 设置下方显示的文本（名称、等级或持续时间）
+        public void SetText(string text)
+        {
+            if (durationText != null)
+            {
+                durationText.gameObject.SetActive(true);
+                durationText.text = text;
+            }
+        }
     }
 }
