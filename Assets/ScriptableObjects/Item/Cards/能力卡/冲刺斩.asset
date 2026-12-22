@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07efb66d0b9eeb8419f885f3dc283f09, type: 3}
+  m_Name: "\u51B2\u523A\u65A9"
+  m_EditorClassIdentifier: Assembly-CSharp::Charge.Items.AbilityData
+  cardName: "\u51B2\u523A\u65A9"
+  description: "\u5173\u5361\u5185\u6BCF\u83B7\u5F975%\u7684\u989D\u5916\u79FB\u52A8\u901F\u5EA6,\u542F\u52A8\u5F3A\u5EA6+4"
+  icon: {fileID: 0}
+  specialComponentName: Charge.Abilities.SprintAttack
+  statusToApply: []
+  onPickupModifiers: []
+  isSingleUse: 0
+  trigger: 0
+  conditionType: 0
+  conditionValue: 0
+  costType: 0
+  costAmount: 0
+  requiredCount: 1
+  scaleWithCount: 1
+  bonusStats: []
+  shieldAmount: 0
+  isShieldPercent: 0
+  shieldDuration: 0
+  healAmount: 0
+  modifiers:
+  - statType: 0
+    value: 4
+    isPercent: 0
+    sourceId: 
+    durationType: 0
+    durationSeconds: 0

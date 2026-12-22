@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d747f9c7578020e4b932881553b6df4f, type: 3}
+  m_Name: EnemyDropDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::Charge.Items.ItemDatabase
+  allItems:
+  - {fileID: 11400000, guid: e250fd32319505741b7d118a8859b6bf, type: 2}
+  - {fileID: 11400000, guid: 1eb1dbc742abd464eafda9e166b60afa, type: 2}
+  - {fileID: 11400000, guid: b87d1c978962e5947b2b169e0f658dd3, type: 2}

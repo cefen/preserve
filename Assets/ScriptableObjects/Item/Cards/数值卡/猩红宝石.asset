@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af269b2c1d5beb44cbc2406edfb64574, type: 3}
+  m_Name: "\u7329\u7EA2\u5B9D\u77F3"
+  m_EditorClassIdentifier: Assembly-CSharp::Charge.Items.ItemData
+  itemName: "\u7329\u7EA2\u5B9D\u77F3"
+  description: "\u751F\u547D - 10%\n\u6700\u5927\u751F\u547D + 10"
+  icon: {fileID: -3354242824055913723, guid: 59983444a977a3f4bb4d74edae302d64, type: 3}
+  pickupColor: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+  modifiers:
+  - statType: 5
+    value: 10
+    isPercent: 0
+    sourceId: 
+    durationType: 1
+    durationSeconds: 0
+  isHealPercent: 1
+  healAmount: -0.1
+  isPotion: 0
+  potionRarity: 0
+  potionUseDelay: 0.5

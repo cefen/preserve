@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07efb66d0b9eeb8419f885f3dc283f09, type: 3}
+  m_Name: "\u8FC7\u996E\u7528"
+  m_EditorClassIdentifier: Assembly-CSharp::Charge.Items.AbilityData
+  cardName: "\u8FC7\u996E\u7528"
+  description: "\u6BCF\u6D88\u8017\u4E00\u74F6\u836F\u6C34,\u5F53\u524D\u5173\u5361\u542F\u52A8\u5F3A\u5EA6+<val>10</val>;\u5E76\u83B7\u5F97\u81EA\u8EAB\u751F\u547D\u503C10%\u7684\u62A4\u76FE,\u6301\u7EED10s"
+  icon: {fileID: 0}
+  specialComponentName: 
+  onPickupModifiers: []
+  isSingleUse: 0
+  trigger: 6
+  conditionType: 0
+  conditionValue: 0
+  costType: 0
+  costAmount: 0
+  requiredCount: 1
+  scaleWithCount: 0
+  bonusStats: []
+  shieldAmount: 0.1
+  isShieldPercent: 1
+  shieldDuration: 10
+  healAmount: 0
+  modifiers:
+  - statType: 0
+    value: 10
+    isPercent: 0
+    sourceId: ' '
+    durationType: 0
+    durationSeconds: 0

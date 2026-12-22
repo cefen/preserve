@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: d39f6ba8119997e49b9ca4d998194307
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1020636829513092940
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_0
+  - first:
+      213: -158309902638116983
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_1
+  - first:
+      213: 2569933058951548558
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_2
+  - first:
+      213: 4393731315044952159
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_3
+  - first:
+      213: -103887813209173224
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_4
+  - first:
+      213: -3446521098499524953
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_5
+  - first:
+      213: -8458511112687680541
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_6
+  - first:
+      213: 4479555003113730612
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_7
+  - first:
+      213: -3022600487785798671
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_8
+  - first:
+      213: 413161433931374355
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_9
+  - first:
+      213: -1688325303146397747
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_10
+  - first:
+      213: 4067766420144208353
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_11
+  - first:
+      213: 2993087542541777382
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_12
+  - first:
+      213: -6633825058543040098
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_13
+  - first:
+      213: -5558927939073037620
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_14
+  - first:
+      213: -1657423242496123239
+    second: pixellab-pixel-art-dark-magic-potion--c-1792916136569_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 193
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f0fc3f9c70a2e00800000000000000
+      internalID: 1020636829513092940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 193
+        width: 47
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f04d87bf19dcdf0800000000000000
+      internalID: -158309902638116983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 193
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e0753408c3aa320800000000000000
+      internalID: 2569933058951548558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 193
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58a3cf1a5ba9fc30800000000000000
+      internalID: 4393731315044952159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 129
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813dc25959aee8ef0800000000000000
+      internalID: -103887813209173224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_5
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 129
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6fb05425f7b20d0800000000000000
+      internalID: -3446521098499524953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_6
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 129
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e38e8745f45d9a80800000000000000
+      internalID: -8458511112687680541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 130
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432fa68aa839a2e30800000000000000
+      internalID: 4479555003113730612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 65
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3ea9beed09d06d0800000000000000
+      internalID: -3022600487785798671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_9
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 66
+        width: 56
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fde589228dbb500800000000000000
+      internalID: 413161433931374355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 65
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfb7a8f41dd198e0800000000000000
+      internalID: -1688325303146397747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 65
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e935f5d10c937830800000000000000
+      internalID: 4067766420144208353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_12
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1
+        width: 44
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e979da0345998920800000000000000
+      internalID: 2993087542541777382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_13
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99057bb14befe3a0800000000000000
+      internalID: -6633825058543040098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_14
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1
+        width: 52
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaae8bed78bad2b0800000000000000
+      internalID: -5558927939073037620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-pixel-art-dark-magic-potion--c-1792916136569_15
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1
+        width: 47
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99eda84a756aff8e0800000000000000
+      internalID: -1657423242496123239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_0: 1020636829513092940
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_1: -158309902638116983
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_10: -1688325303146397747
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_11: 4067766420144208353
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_12: 2993087542541777382
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_13: -6633825058543040098
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_14: -5558927939073037620
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_15: -1657423242496123239
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_2: 2569933058951548558
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_3: 4393731315044952159
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_4: -103887813209173224
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_5: -3446521098499524953
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_6: -8458511112687680541
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_7: 4479555003113730612
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_8: -3022600487785798671
+      pixellab-pixel-art-dark-magic-potion--c-1792916136569_9: 413161433931374355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

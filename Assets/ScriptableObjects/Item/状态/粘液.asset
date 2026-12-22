@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1f53be01527c924d9406012c17664a7, type: 3}
+  m_Name: "\u7C98\u6DB2"
+  m_EditorClassIdentifier: Assembly-CSharp::Charge.Stats.StatusEffectData
+  statusName: "\u7C98\u6DB2"
+  description: "\u79FB\u52A8\u901F\u5EA6-20%,\u4FDD\u63013s"
+  icon: {fileID: -4726080356730377898, guid: c767a15dcf3abe34e81c90347b9d5dcd, type: 3}
+  duration: 3
+  tickInterval: 0.5
+  damagePerTick: 0
+  stackType: 1
+  modifiers:
+  - statType: 4
+    value: -0.2
+    isPercent: 1
+    sourceId: 
+    durationType: 0
+    durationSeconds: 0
+  popupColor: {r: 0, g: 1, b: 0.4980392, a: 1}

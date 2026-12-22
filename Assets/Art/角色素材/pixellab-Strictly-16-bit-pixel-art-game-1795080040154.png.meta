@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: c0656ea9e3a511e46a84578f8bfb47cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4310035739441814449
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_0
+  - first:
+      213: 8019707581819024374
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_1
+  - first:
+      213: -1408059955284752387
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_2
+  - first:
+      213: 3485036499316283463
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_3
+  - first:
+      213: 8594843462755550380
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_4
+  - first:
+      213: 8356392273721536395
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_5
+  - first:
+      213: -1501037251777740673
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_6
+  - first:
+      213: 5293209728917936492
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_7
+  - first:
+      213: -1197709343654111719
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_8
+  - first:
+      213: -2578326176219865703
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_9
+  - first:
+      213: 2059216463647820969
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_10
+  - first:
+      213: -8319759402032664106
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_11
+  - first:
+      213: -1755607947550815124
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_12
+  - first:
+      213: 7599414004970587869
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_13
+  - first:
+      213: -7526182503535383255
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_14
+  - first:
+      213: 7363532005444233163
+    second: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 193
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbdaa26ba250db30800000000000000
+      internalID: 4310035739441814449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 193
+        width: 62
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f374d03e89bb4f60800000000000000
+      internalID: 8019707581819024374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 193
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7ccce4ee0957ce0800000000000000
+      internalID: -1408059955284752387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 193
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748940b4b365d5030800000000000000
+      internalID: 3485036499316283463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 129
+        width: 52
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca402a98794074770800000000000000
+      internalID: 8594843462755550380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_5
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 129
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fadf6bf7ed7f370800000000000000
+      internalID: 8356392273721536395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_6
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 129
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70c825829e3b2be0800000000000000
+      internalID: -1501037251777740673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 129
+        width: 62
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c699bcd2432457940800000000000000
+      internalID: 5293209728917936492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 65
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916945b92b1e06fe0800000000000000
+      internalID: -1197709343654111719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_9
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 65
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dd257d002f73cd0800000000000000
+      internalID: -2578326176219865703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_10
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 65
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac4d57a67ec39c10800000000000000
+      internalID: 2059216463647820969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_11
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 65
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1702167e64a8c80800000000000000
+      internalID: -8319759402032664106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c81619fd3d2a7e0800000000000000
+      internalID: -1755607947550815124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_13
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1
+        width: 60
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6866b26ca867960800000000000000
+      internalID: 7599414004970587869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d630273e0ad8790800000000000000
+      internalID: -7526182503535383255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-Strictly-16-bit-pixel-art-game-1795080040154_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1
+        width: 56
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc729b46855803660800000000000000
+      internalID: 7363532005444233163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_0: 4310035739441814449
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_1: 8019707581819024374
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_10: 2059216463647820969
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_11: -8319759402032664106
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_12: -1755607947550815124
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_13: 7599414004970587869
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_14: -7526182503535383255
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_15: 7363532005444233163
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_2: -1408059955284752387
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_3: 3485036499316283463
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_4: 8594843462755550380
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_5: 8356392273721536395
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_6: -1501037251777740673
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_7: 5293209728917936492
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_8: -1197709343654111719
+      pixellab-Strictly-16-bit-pixel-art-game-1795080040154_9: -2578326176219865703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
